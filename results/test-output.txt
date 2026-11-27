@@ -1,0 +1,12 @@
+test_cross_project_isolation_holds (test_lab.RoleMatrix.test_cross_project_isolation_holds) ... ok
+test_deny_by_default_closes_unenforced_routes (test_lab.RoleMatrix.test_deny_by_default_closes_unenforced_routes) ... ok
+test_missing_middleware_is_caught_per_role (test_lab.RoleMatrix.test_missing_middleware_is_caught_per_role) ... ok
+test_negative_fully_enforced_app_has_zero_violations (test_lab.RoleMatrix.test_negative_fully_enforced_app_has_zero_violations) ... ok
+test_undeclared_route_must_fail_closed (test_lab.RoleMatrix.test_undeclared_route_must_fail_closed) ... ok
+test_negative_unrestricted_key_and_allowed_actions_not_flagged (test_lab.WindowAudit.test_negative_unrestricted_key_and_allowed_actions_not_flagged) ... ok
+test_restricted_key_overreach_in_window_flagged (test_lab.WindowAudit.test_restricted_key_overreach_in_window_flagged) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK

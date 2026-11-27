@@ -1,0 +1,68 @@
+{
+  "baseline_all_enforced": {
+    "cases": 18,
+    "violations": [],
+    "cross_project_non_404": 0
+  },
+  "regression_two_routes_unenforced": {
+    "cases": 18,
+    "violations": 3,
+    "cross_project_non_404": 0,
+    "violating_cases": [
+      {
+        "route": "PATCH /v1/project/settings",
+        "role": "tool_executor",
+        "expected": 403,
+        "got": 200
+      },
+      {
+        "route": "POST /v1/keys",
+        "role": "tool_executor",
+        "expected": 403,
+        "got": 200
+      },
+      {
+        "route": "POST /v1/keys",
+        "role": "platform_manager",
+        "expected": 403,
+        "got": 200
+      }
+    ]
+  },
+  "regression_with_deny_by_default": {
+    "cases": 18,
+    "violations": 0,
+    "cross_project_non_404": 0
+  },
+  "new_route_not_in_policy": {
+    "cases": 21,
+    "violations": 3,
+    "cross_project_non_404": 0,
+    "violating_cases": [
+      {
+        "route": "POST /v1/project/webhooks",
+        "role": "tool_executor",
+        "expected": 403,
+        "got": 200
+      },
+      {
+        "route": "POST /v1/project/webhooks",
+        "role": "platform_manager",
+        "expected": 403,
+        "got": 200
+      },
+      {
+        "route": "POST /v1/project/webhooks",
+        "role": "no_role",
+        "expected": 403,
+        "got": 200
+      }
+    ]
+  },
+  "incident_window_review": {
+    "log_events": 5000,
+    "flagged_for_review": 553,
+    "distinct_keys": 40,
+    "flagged_outside_window": 0
+  }
+}
